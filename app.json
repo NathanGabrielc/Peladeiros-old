@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Pelada Manager",
+    "slug": "pelada-manager",
+    "scheme": "pelada-manager",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
